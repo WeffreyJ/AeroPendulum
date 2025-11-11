@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# OS cruft
+.DS_Store
+
+# RL outputs
+models/
+logs/
+results/
+tb_logs/
+
+# Jupyter
+.ipynb_checkpoints/

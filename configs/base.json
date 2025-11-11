@@ -1,0 +1,46 @@
+{
+  "env": {
+    "dt": 0.02,
+    "M": 0.2,
+    "l": 0.3,
+    "c": 0.05,
+    "K": 0.5,
+    "g": 9.81,
+    "max_voltage": 6.0,
+    "theta_ref": 0.0,
+    "max_theta": null,
+    "max_theta_dot": 20.0,
+    "max_steps": null,
+    "mode": "regulation",
+    "difficulty_level": 1,
+    "randomize_params": false,
+    "param_noise_std": 0.1,
+    "disturbance_mode": "none",
+    "obs_noise_std_theta": 0.0,
+    "obs_noise_std_theta_dot": 0.0,
+    "max_dv_per_step": null,
+    "theta_ref_step": 0.174533,
+    "t_step": 2.0,
+    "sine_amplitude": 0.174533,
+    "sine_frequency": 0.5,
+    "impulse_times": null,
+    "impulse_magnitude": 1.0,
+    "gust_strength": 0.5,
+    "gust_cutoff": 1.0
+  },
+  "reward": {
+    "w_theta": 2.0,
+    "w_theta_dot": 0.1,
+    "w_u": 0.001
+  },
+  "training": {
+    "timesteps": 200000,
+    "seed": 0,
+    "logdir": "./tb_logs/aeropendulum_sac",
+    "learning_rate": 3e-4,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "gamma": 0.99
+  }
+}
+
